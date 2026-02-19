@@ -1,0 +1,18 @@
+============================================================
+PRIMETRADE.AI - TRADING STRATEGIES BASED ON SENTIMENT ANALYSIS
+============================================================
+
+STRATEGY 1: SENTIMENT-BASED POSITION SIZING
+----------------------------------------
+Greed Days: Increase size 25-30%, leverage up to 3x, prefer LONG
+Fear Days: Reduce size 40-50%, leverage below 2x, prefer SHORT/cash
+
+STRATEGY 2: SEGMENT-SPECIFIC RULES
+----------------------------------------
+Frequent Traders: 50% fewer trades on Fear days
+Infrequent Traders: Selective opportunities on Fear days
+All Traders: Max leverage 3x, stop-loss mandatory
+
+============================================================
+Generated from Part B analysis - 2026-02-19
+============================================================
